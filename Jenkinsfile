@@ -8,7 +8,9 @@ pipeline {
     stages {
         stage('Pull Repository') {
             steps {
-                echo 'Pulling ....'
+                git branch: 'main',
+                url: 'https://github.com/sadiqmj/billing.git',
+                credentialsId: 'github-access-token'
             }
         }
         stage('Build') {
