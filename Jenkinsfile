@@ -6,6 +6,11 @@ pipeline {
     }
 
     stages {
+        stage('Pull Repository') {
+            steps {
+                echo 'Pulling ....'
+            }
+        }
         stage('Build') {
             steps {
                 echo 'Building ...'
